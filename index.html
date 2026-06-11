@@ -1,136 +1,190 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html lang="zh-Hant">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>野比大雄 - 個人網站</title>
-    <link rel="stylesheet" href="styles.css">
-    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>黃慧如 | 個人網站</title>
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    <header class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="profile-section">
-                    <img src="img/me.png" alt="野比大雄" class="avatar">
-                    <div class="hero-text">
-                        <h1 class="name">野比大雄</h1>
-                        <p class="english-name">Nobita Nobi</p>
-                        <p class="tagline">我是一位雖然常常慢半拍，但總能從生活困難中發現問題，並思考如何用未來科技讓大家過得更好的大學生。</p>
-                    </div>
-                </div>
-            </div>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">黃慧如</div>
+      <nav class="nav-links">
+        <a href="#about">關於我</a>
+        <a href="#skills">技能</a>
+        <a href="#works">作品</a>
+        <a href="#timeline">經歷</a>
+        <a href="#contact">聯絡</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">文化發展 × AI 應用</p>
+          <h1>你好，我是<br class="hero-break" />黃慧如</h1>
+          <p class="hero-text">我是一位雖然學習很慢的人，但最後都可以把東西完成的大學生。擅長從使用者需求出發，設計能真正幫助普通人與弱勢族群的文化與科技產品。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#works">我的作品</a>
+            <a class="button button-secondary" href="#contact">聯絡我</a>
+          </div>
+          <div class="hero-meta">
+            <span>NTUT 文化事業發展系｜大二</span>
+            <span>AI / 文化發展 / 策展</span>
+          </div>
         </div>
-    </header>
 
-    <nav class="navigation">
-        <div class="container">
-            <ul>
-                <li><a href="#about">關於我</a></li>
-                <li><a href="#skills">技能</a></li>
-                <li><a href="#projects">作品</a></li>
-                <li><a href="#experience">經歷</a></li>
-                <li><a href="#contact">聯絡</a></li>
-            </ul>
+        <div class="hero-card">
+          <div class="profile-card">
+            <div class="profile-image">
+              <img src="img/0247b2c2cd99dfd3152a4007a51odk75%20(1).webp" alt="黃慧如頭像" />
+            </div>
+            <div class="profile-body">
+              <div class="profile-name">黃慧如</div>
+              <div class="profile-role">文化發展與 AI 應用設計者</div>
+              <p>我希望把理解日常困境的敏感，化成具體的設計與產品。</p>
+            </div>
+          </div>
         </div>
-    </nav>
+      </div>
+    </section>
 
-    <main>
-        <section id="about" class="section">
-            <div class="container">
-                <h2>關於我</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <p><strong>學校：</strong>東京未來大學 生活創意與未來科技學系 大四</p>
-                        <p><strong>升學方向：</strong>未來科技應用、教育科技、互動設計、生活問題解決相關研究所</p>
-                        <p><strong>求職方向：</strong>AI 生活助理企劃、互動產品企劃助理、兒童教育科技助理、使用者體驗研究助理</p>
-                    </div>
-                    <div class="features">
-                        <h3>個人特色</h3>
-                        <ul>
-                            <li>想像力豐富，常能提出天馬行空但有趣的點子</li>
-                            <li>具備同理心，能理解弱勢、害羞或缺乏自信者的需求</li>
-                            <li>失敗經驗很多，但也因此更能理解「需要被幫助的人」</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="skills" class="section">
-            <div class="container">
-                <h2>主要技能</h2>
-                <div class="skills-grid">
-                    <div class="skill-card">
-                        <h3>使用 AI 工具整理想法與產生企劃</h3>
-                    </div>
-                    <div class="skill-card">
-                        <h3>基礎網頁設計：HTML / CSS</h3>
-                    </div>
-                    <div class="skill-card">
-                        <h3>簡報與故事化表達</h3>
-                    </div>
-                    <div class="skill-card">
-                        <h3>使用者需求觀察與情境分析</h3>
-                    </div>
-                    <div class="skill-card">
-                        <h3>未來道具概念發想與產品企劃</h3>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="projects" class="section">
-            <div class="container">
-                <h2>作品</h2>
-                <div class="projects-grid">
-                    <div class="project-card">
-                        <h3>未來道具使用情境分析網站</h3>
-                        <p>介紹多種未來道具在日常生活中的應用情境，例如任意門、竹蜻蜓、時光機等，分析它們能解決什麼問題，以及可能帶來哪些風險。</p>
-                    </div>
-                    <div class="project-card">
-                        <h3>AI 學習陪伴助理企劃</h3>
-                        <p>針對容易分心、學習動機不足的學生，設計一個能提醒作業、安排讀書計畫、鼓勵使用者持續努力的 AI 助理。</p>
-                    </div>
-                    <div class="project-card">
-                        <h3>安心放學路線地圖</h3>
-                        <p>以小學生放學安全為主題，設計一個能標示安全路線、危險路口與朋友集合點的互動地圖。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <section id="experience" class="section">
-            <div class="container">
-                <h2>學習經歷與工作經驗</h2>
-                <div class="experience-content">
-                    <ul>
-                        <li>曾修習未來科技概論、互動設計、基礎程式設計、教育科技與使用者體驗設計等課程</li>
-                        <li>參與「未來道具與生活問題解決」專題，負責情境發想、使用者故事與簡報呈現</li>
-                        <li>曾協助同學整理課堂資料、規劃讀書時間表，並設計簡單的學習提醒工具</li>
-                        <li>在團隊中常扮演「提出使用者困難」與「檢查產品是否真的好用」的角色</li>
-                    </ul>
-                </div>
-            </div>
-        </section>
-
-        <section id="contact" class="section">
-            <div class="container">
-                <h2>聯絡資訊</h2>
-                <div class="contact-content">
-                    <p>我不是成績最好、反應最快的人，但我很能理解普通學生在學習、人際與生活中遇到的挫折，因此希望設計出真正能幫助人的科技產品。</p>
-                    <p><strong>歡迎聯絡：</strong>如果您對我的作品或想法有興趣，歡迎透過以下方式聯繫我！</p>
-                </div>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <div class="container">
-            <p>&copy; 2024 野比大雄. All rights reserved.</p>
+    <section id="about" class="section bg-soft">
+      <div class="container section-grid">
+        <div>
+          <p class="section-label">關於我</p>
+          <h2>用溫暖、明亮的設計連結人與科技。</h2>
+          <p>我不是成績最好、反應最快的人，卻能理解普通學生在學習、人際與生活中遇到的挫折，並希望設計出真正能幫助人的科技產品。</p>
         </div>
-    </footer>
+        <div class="feature-list">
+          <article class="feature-card accent-yellow">
+            <h3>想像力豐富</h3>
+            <p>常能提出天馬行空又實用的故事化企劃點子。</p>
+          </article>
+          <article class="feature-card accent-blue">
+            <h3>同理心強</h3>
+            <p>理解弱勢、害羞或缺乏自信者的需求，讓設計更友善。</p>
+          </article>
+          <article class="feature-card accent-soft">
+            <h3>持續完成</h3>
+            <p>雖然學習慢，卻能一步步把作品與專案完成。</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-    <script src="script.js"></script>
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">技能專區</p>
+          <h2>我擅長的 5 項能力</h2>
+        </div>
+        <div class="skill-grid">
+          <article class="skill-card">
+            <h3>AI 工具應用</h3>
+            <p>使用 AI 整理構想、生成企劃內容與支援學習流程。</p>
+          </article>
+          <article class="skill-card">
+            <h3>基礎網頁設計</h3>
+            <p>熟悉 HTML / CSS，能設計簡潔明確的網頁介面。</p>
+          </article>
+          <article class="skill-card">
+            <h3>簡報與故事化表達</h3>
+            <p>將創意轉成清楚、有感的簡報與敘事內容。</p>
+          </article>
+          <article class="skill-card">
+            <h3>使用者觀察</h3>
+            <p>聚焦需求與情境，找出真正能解決的問題。</p>
+          </article>
+          <article class="skill-card">
+            <h3>道具概念發想</h3>
+            <p>擅長為未來生活打造可想像、可行的產品情境。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="works" class="section bg-soft">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">作品集</p>
+          <h2>我的生活問題解決案例</h2>
+        </div>
+        <div class="project-grid">
+          <article class="project-card">
+            <span class="project-tag">未來道具卡片</span>
+            <h3>未來道具使用情境分析網站</h3>
+            <p>介紹任意門、竹蜻蜓、時光機等道具在生活中的應用，分析它們可解決的問題與潛在風險。</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">AI 助手企劃</span>
+            <h3>AI 學習陪伴助理</h3>
+            <p>針對分心與學習動機不足者設計提醒作業、安排讀書計畫與持續鼓勵的 AI 助理。</p>
+          </article>
+          <article class="project-card">
+            <span class="project-tag">安全出遊</span>
+            <h3>安心放學路線地圖</h3>
+            <p>為小學生標示安全路線、危險路口與集合點，讓家長與孩子更安心。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="timeline" class="section">
+      <div class="container section-grid">
+        <div>
+          <p class="section-label">學習經歷</p>
+          <h2>從課堂到專題，我一直在思考怎麼設計更有溫度的服務。</h2>
+          <p>我曾修習未來科技概論、互動設計、基礎程式設計、教育科技與使用者體驗設計。專題中負責情境發想、使用者故事與簡報，並協助團隊檢視產品是否真正好用。</p>
+        </div>
+        <div class="timeline-card">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <h3>創意提案佳作</h3>
+              <p>校內「未來生活創意提案」佳作。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <h3>AI 基礎課程</h3>
+              <p>完成 AI 工具應用基礎課程，持續將 AI 納入企劃流程。</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div>
+              <h3>產品展示</h3>
+              <p>參與兒童學習陪伴產品專題展示，將設計成果與使用者回饋結合。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section bg-primary-panel">
+      <div class="container contact-card">
+        <div>
+          <p class="section-label">聯絡我</p>
+          <h2>一起設計更友善的未來生活吧</h2>
+          <p>如果你正在尋找能把文化發展、AI 應用與使用者需求結合的團隊成員，我樂於分享我的想法與作品。</p>
+        </div>
+        <div class="contact-links">
+          <a class="button button-secondary" href="mailto:t113a50042@ntut.org.tw">Email 聯絡</a>
+          <a class="button button-primary" href="https://github.com/nobita-nobi" target="_blank">GitHub</a>
+          <a class="button button-secondary" href="https://linkedin.com/in/nobita-nobi" target="_blank">LinkedIn</a>
+        </div>
+        <div class="contact-details">
+          <p><strong>Email</strong>：t113a50042@ntut.org.tw</p>
+          <p><strong>GitHub</strong>：<a href="https://github.com/nobita-nobi" target="_blank">github.com/nobita-nobi</a></p>
+          <p><strong>LinkedIn</strong>：<a href="https://linkedin.com/in/nobita-nobi" target="_blank">linkedin.com/in/nobita-nobi</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
 </body>
 </html>
